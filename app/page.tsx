@@ -12,9 +12,37 @@ const advantages = [
   { icon: Zap, title: 'Ready to activate', text: 'A clear, memorable .com that’s easy to say, share, and build a brand around.' },
 ]
 
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://agentnativeauth.com/#website',
+      url: 'https://agentnativeauth.com/',
+      name: 'AgentNativeAuth.com',
+      inLanguage: 'en',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://agentnativeauth.com/#webpage',
+      url: 'https://agentnativeauth.com/',
+      name: 'AgentNativeAuth.com — Premium AI Agent Identity Domain',
+      description: 'AgentNativeAuth.com is available for acquisition. A premium domain for the future of AI agent identity, authentication, and security.',
+      isPartOf: { '@id': 'https://agentnativeauth.com/#website' },
+      about: [
+        { '@type': 'Thing', name: 'AI agent identity' },
+        { '@type': 'Thing', name: 'AI agent authentication' },
+        { '@type': 'Thing', name: 'Agent authorization' },
+        { '@type': 'Thing', name: 'Agentic AI security' },
+      ],
+      inLanguage: 'en',
+    },
+  ],
+}
+
 export default function Home() {
   return (
-    <main className="site-shell">
+    <div className="site-shell">
       <div className="ambient ambient-one" aria-hidden="true" />
       <div className="ambient ambient-two" aria-hidden="true" />
       <header className="topbar wrap">
@@ -22,6 +50,8 @@ export default function Home() {
         <a className="nav-cta" href="#contact">Inquire about this domain <ArrowUpRight size={15} /></a>
       </header>
 
+      <main id="main-content">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />
       <section className="hero wrap" id="home">
         <div className="hero-copy">
           <div className="availability"><span className="pulse" /> Available for acquisition</div>
@@ -51,9 +81,12 @@ export default function Home() {
 
       <section className="section benefits wrap"><div className="benefits-heading"><p className="eyebrow">THE OPPORTUNITY</p><h2>More than a domain.<br /><span>A point of view.</span></h2><p>A distinctive name for a defining category—ready for the team that will shape it.</p></div><div className="benefits-list">{advantages.map(({ icon: Icon, title, text }, index) => <article className="benefit" key={title}><div className="benefit-number">0{index + 1}</div><div className="benefit-icon"><Icon size={19} /></div><div><h3>{title}</h3><p>{text}</p></div><ArrowUpRight className="benefit-arrow" size={17} /></article>)}</div></section>
 
+      <section className="section faq-section wrap" id="faq" aria-labelledby="faq-title"><div className="faq-heading"><p className="eyebrow">CLEAR ANSWERS</p><h2 id="faq-title">AI agent identity, <span>explained.</span></h2><p>Core terms behind the AgentNativeAuth.com domain and the category it represents.</p></div><div className="faq-list"><details><summary>What is AgentNativeAuth.com?</summary><p>AgentNativeAuth.com is a domain name offered for acquisition. It is suited to a brand or product working on AI agent identity, authentication, or authorization; the domain itself is not an authentication service.</p></details><details><summary>What does AI agent authentication mean?</summary><p>AI agent authentication is the process of verifying which software agent or workload is requesting access. Autonomous agent authentication may use machine-to-machine credentials or other workload identity mechanisms, depending on the system.</p></details><details><summary>How are authentication and authorization different?</summary><p>Authentication verifies an agent&apos;s identity. Authorization determines which tools, data, or actions that verified agent is permitted to access.</p></details><details><summary>What is agentic AI security?</summary><p>Agentic AI security includes the controls used to identify agents, authenticate requests, and apply authorization policies. AI identity management can also cover how agent credentials and permissions are issued, updated, and revoked.</p></details></div></section>
+
       <section className="contact-section" id="contact"><div className="contact-glow" aria-hidden="true" /><div className="contact-inner wrap"><div className="contact-copy"><p className="eyebrow">THE NEXT MOVE IS YOURS</p><h2>Let’s talk<br /><span>about what’s next.</span></h2><p>Interested in AgentNativeAuth.com? Reach out directly to discuss the domain and your offer.</p><div className="contact-note"><Mail size={17} /><span>Direct, confidential conversations.<br /><strong>No forms. No obligation.</strong></span></div></div><div className="direct-contact"><div className="direct-contact-top"><span className="direct-contact-icon"><Mail size={19} /></span><span>DIRECT DOMAIN INQUIRIES</span></div><p className="direct-contact-label">Email us directly</p><a className="direct-email" href="mailto:abdelali.domains@gmail.com?subject=AgentNativeAuth.com%20Acquisition%20Inquiry">abdelali.domains@gmail.com</a><div className="direct-contact-rule" /><p className="direct-contact-detail">For acquisition offers and questions about AgentNativeAuth.com.</p><a className="button button-primary direct-contact-button" href="mailto:abdelali.domains@gmail.com?subject=AgentNativeAuth.com%20Acquisition%20Inquiry">Email about this domain <ArrowUpRight size={16} /></a></div></div></section>
 
+      </main>
       <footer className="footer wrap"><a href="#home" className="brand"><span className="brand-mark"><Fingerprint size={18} /></span><span>Agent<span className="brand-light">NativeAuth.com</span></span></a><p>Identity is the beginning of trust.</p><span>© {new Date().getFullYear()} AgentNativeAuth.com</span></footer>
-    </main>
+    </div>
   )
 }

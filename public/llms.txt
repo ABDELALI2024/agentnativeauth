@@ -1,0 +1,19 @@
+# AgentNativeAuth.com
+
+> AgentNativeAuth.com is a domain name offered for acquisition, intended for a brand or product focused on AI agent identity, authentication, authorization, or security. The domain itself is not an authentication service.
+
+## About
+
+The website presents AgentNativeAuth.com as a domain opportunity. Its subject area is the identity and access controls used by autonomous software agents and other machine workloads.
+
+## Key concepts
+
+- AI agent identity: identifying the software agent or workload making a request.
+- AI agent authentication: verifying that identity before access is granted.
+- Authorization: deciding which resources or actions an authenticated agent may use.
+- Agentic AI security: applying identity, authentication, and authorization controls to systems that use AI agents.
+- Machine-to-machine authentication: verifying software workloads communicating without a person directly logging in.
+
+## Website
+
+- [Home](https://agentnativeauth.com/): domain overview, acquisition availability, and direct contact details.
