@@ -3,8 +3,23 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  metadataBase: new URL('https://agentnativeauth.com'),
+  title: 'AgentNativeAuth.com — Premium AI Agent Identity Domain',
+  description: 'AgentNativeAuth.com is available for acquisition. A premium domain for the future of AI agent identity, authentication, and security.',
+  applicationName: 'AgentNativeAuth.com',
+  openGraph: {
+    title: 'AgentNativeAuth.com — The Future of AI Agent Authentication',
+    description: 'A premium domain for the future of AI agent identity, authentication, and security. Available for acquisition.',
+    url: 'https://agentnativeauth.com',
+    siteName: 'AgentNativeAuth.com',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'AgentNativeAuth.com — Premium AI Agent Identity Domain',
+    description: 'A premium domain for the future of AI agent identity, authentication, and security.',
+  },
+  robots: { index: true, follow: true },
   generator: 'v0.app',
   icons: {
     icon: [
@@ -26,11 +41,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light dark',
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: 'white' },
-    { media: '(prefers-color-scheme: dark)', color: 'black' },
-  ],
+  colorScheme: 'dark',
+  themeColor: '#080c19',
 }
 
 export default function RootLayout({
