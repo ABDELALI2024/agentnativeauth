@@ -18,7 +18,7 @@ export default function Home() {
       <div className="ambient ambient-one" aria-hidden="true" />
       <div className="ambient ambient-two" aria-hidden="true" />
       <header className="topbar wrap">
-        <a href="#home" className="brand" aria-label="Agent Native Auth home"><span className="brand-mark"><Fingerprint size={20} /></span><span>agent<span className="brand-light">native</span></span></a>
+        <a href="#home" className="brand" aria-label="Agent Native Auth home"><span className="brand-mark"><Fingerprint size={20} /></span><span>Agent<span className="brand-light">NativeAuth.com</span></span></a>
         <a className="nav-cta" href="#contact">Inquire about this domain <ArrowUpRight size={15} /></a>
       </header>
 
@@ -53,7 +53,7 @@ export default function Home() {
 
       <section className="contact-section" id="contact"><div className="contact-glow" aria-hidden="true" /><div className="contact-inner wrap"><div className="contact-copy"><p className="eyebrow">THE NEXT MOVE IS YOURS</p><h2>Let’s talk<br /><span>about what’s next.</span></h2><p>Interested in AgentNativeAuth.com? Reach out directly to discuss the domain and your offer.</p><div className="contact-note"><Mail size={17} /><span>Direct, confidential conversations.<br /><strong>No forms. No obligation.</strong></span></div></div><div className="direct-contact"><div className="direct-contact-top"><span className="direct-contact-icon"><Mail size={19} /></span><span>DIRECT DOMAIN INQUIRIES</span></div><p className="direct-contact-label">Email us directly</p><a className="direct-email" href="mailto:abdelali.domains@gmail.com?subject=AgentNativeAuth.com%20Acquisition%20Inquiry">abdelali.domains@gmail.com</a><div className="direct-contact-rule" /><p className="direct-contact-detail">For acquisition offers and questions about AgentNativeAuth.com.</p><a className="button button-primary direct-contact-button" href="mailto:abdelali.domains@gmail.com?subject=AgentNativeAuth.com%20Acquisition%20Inquiry">Email about this domain <ArrowUpRight size={16} /></a></div></div></section>
 
-      <footer className="footer wrap"><a href="#home" className="brand"><span className="brand-mark"><Fingerprint size={18} /></span><span>agent<span className="brand-light">native</span></span></a><p>Identity is the beginning of trust.</p><span>© {new Date().getFullYear()} AgentNativeAuth.com</span></footer>
+      <footer className="footer wrap"><a href="#home" className="brand"><span className="brand-mark"><Fingerprint size={18} /></span><span>Agent<span className="brand-light">NativeAuth.com</span></span></a><p>Identity is the beginning of trust.</p><span>© {new Date().getFullYear()} AgentNativeAuth.com</span></footer>
     </main>
   )
 }

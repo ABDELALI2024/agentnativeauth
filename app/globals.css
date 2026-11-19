@@ -64,4 +64,5 @@ h1,h2,h3,p { margin-top: 0; }.hero h1 { max-width: 570px; font-size: clamp(42px,
 .direct-contact-rule { height:1px; margin:22px 0 15px; background:rgba(166,181,227,.12); }
 .direct-contact-detail { margin:0 0 18px; color:#929db6; font-size:10px; line-height:1.7; }
 .direct-contact-button { width:100%; }
-@media (max-width:650px) { .direct-contact { padding:22px 19px; } .direct-email { font-size:clamp(17px,5vw,22px); } }
+@media (max-width:650px) { .direct-contact { padding:22px 19px; } .direct-email { font-size:clamp(17px,5vw,22px); } .topbar .brand { gap:7px; font-size:12px; } .topbar .brand-mark { width:28px; height:28px; } .nav-cta { gap:5px; font-size:9px; } }
+@media (max-width:360px) { .topbar .brand { font-size:10px; } .nav-cta { font-size:8px; } }
