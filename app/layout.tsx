@@ -4,13 +4,15 @@ import './globals.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://agentnativeauth.com'),
-  title: 'AgentNativeAuth.com — Premium AI Agent Identity Domain',
-  description: 'AgentNativeAuth.com is available for acquisition. A premium domain for the future of AI agent identity, authentication, and security.',
+  title: 'AgentNativeAuth.com — AI Agent Identity Domain for Acquisition',
+  description: 'AgentNativeAuth.com is a domain name offered for acquisition, suited to a brand or product focused on AI agent identity, authentication, authorization, or security. The domain itself is not an authentication service.',
+  keywords: ['AI agent identity', 'AI agent authentication', 'agent authorization', 'agentic AI security', 'domain acquisition'],
+  category: 'Domain name acquisition',
   applicationName: 'AgentNativeAuth.com',
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'AgentNativeAuth.com — The Future of AI Agent Authentication',
-    description: 'A premium domain for the future of AI agent identity, authentication, and security. Available for acquisition.',
+    title: 'AgentNativeAuth.com — AI Agent Identity Domain',
+    description: 'AgentNativeAuth.com is a domain name offered for acquisition, suited to a brand or product focused on AI agent identity, authentication, authorization, or security.',
     url: 'https://agentnativeauth.com',
     siteName: 'AgentNativeAuth.com',
     type: 'website',
@@ -23,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AgentNativeAuth.com — Premium AI Agent Identity Domain',
-    description: 'A premium domain for the future of AI agent identity, authentication, and security.',
+    title: 'AgentNativeAuth.com — AI Agent Identity Domain',
+    description: 'Domain name offered for acquisition. Suited to a brand focused on AI agent identity, authentication, authorization, or security.',
     images: ['/opengraph-image'],
   },
   robots: { index: true, follow: true },

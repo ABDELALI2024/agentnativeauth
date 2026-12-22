@@ -7,9 +7,9 @@ const useCases = [
 ]
 
 const advantages = [
-  { icon: Sparkles, title: 'Own the category', text: 'A rare, exact-match name for the fast-emerging agent identity space.' },
-  { icon: Network, title: 'Built for what’s next', text: 'Position your product at the intersection of AI agents, identity, and trust.' },
-  { icon: Zap, title: 'Ready to activate', text: 'A clear, memorable .com that’s easy to say, share, and build a brand around.' },
+  { icon: Sparkles, title: 'Category-relevant name', text: 'AgentNativeAuth brings together language associated with AI agents and authentication.' },
+  { icon: Network, title: 'A brand direction', text: 'A domain name for a brand or product focused on AI agents, identity, and access.' },
+  { icon: Zap, title: 'A .com domain', text: 'AgentNativeAuth.com is a .com domain name offered for acquisition.' },
 ]
 
 const structuredData = {
@@ -26,16 +26,57 @@ const structuredData = {
       '@type': 'WebPage',
       '@id': 'https://agentnativeauth.com/#webpage',
       url: 'https://agentnativeauth.com/',
-      name: 'AgentNativeAuth.com — Premium AI Agent Identity Domain',
-      description: 'AgentNativeAuth.com is available for acquisition. A premium domain for the future of AI agent identity, authentication, and security.',
+      name: 'AgentNativeAuth.com — AI Agent Identity Domain for Acquisition',
+      description: 'AgentNativeAuth.com is a domain name offered for acquisition, suited to a brand or product focused on AI agent identity, authentication, authorization, or security. The domain itself is not an authentication service.',
       isPartOf: { '@id': 'https://agentnativeauth.com/#website' },
       about: [
         { '@type': 'Thing', name: 'AI agent identity' },
         { '@type': 'Thing', name: 'AI agent authentication' },
         { '@type': 'Thing', name: 'Agent authorization' },
         { '@type': 'Thing', name: 'Agentic AI security' },
+        { '@type': 'Thing', name: 'Domain name acquisition' },
       ],
       inLanguage: 'en',
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://agentnativeauth.com/#faq',
+      url: 'https://agentnativeauth.com/#faq',
+      isPartOf: { '@id': 'https://agentnativeauth.com/#webpage' },
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is AgentNativeAuth.com?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'AgentNativeAuth.com is a domain name offered for acquisition. It is suited to a brand or product working on AI agent identity, authentication, or authorization; the domain itself is not an authentication service.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What does AI agent authentication mean?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'AI agent authentication is the process of verifying which software agent or workload is requesting access. Autonomous agent authentication may use machine-to-machine credentials or other workload identity mechanisms, depending on the system.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How are authentication and authorization different?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Authentication verifies an agent’s identity. Authorization determines which tools, data, or actions that verified agent is permitted to access.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is agentic AI security?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Agentic AI security includes the controls used to identify agents, authenticate requests, and apply authorization policies. AI identity management can also cover how agent credentials and permissions are issued, updated, and revoked.',
+          },
+        },
+      ],
     },
   ],
 }
@@ -55,15 +96,15 @@ export default function Home() {
       <section className="hero wrap" id="home">
         <div className="hero-copy">
           <div className="availability"><span className="pulse" /> Available for acquisition</div>
-          <p className="eyebrow">THE IDENTITY LAYER FOR WHAT’S NEXT</p>
-          <h1>The future of AI agent authentication <span>starts here.</span></h1>
-          <p className="hero-description">The trust layer for an autonomous world begins with a name that says exactly what you’re building.</p>
+          <p className="eyebrow">A DOMAIN NAME OFFERED FOR ACQUISITION</p>
+          <h1>A name for AI agent identity <span>and authentication.</span></h1>
+          <p className="hero-description">AgentNativeAuth.com is a domain name that may suit a brand or product focused on identity and access for autonomous software. The domain itself is not an authentication service.</p>
           <div className="hero-actions"><a className="button button-primary" href="#contact">Make an offer <ArrowRight size={17} /></a><a className="text-link" href="#why">Explore the opportunity <ArrowDownRight size={16} /></a></div>
-          <div className="hero-proof"><span className="proof-icon"><BadgeCheck size={16} /></span><span>A premium digital asset for the agentic era</span></div>
+          <div className="hero-proof"><span className="proof-icon"><BadgeCheck size={16} /></span><span>A domain name for the agent identity space</span></div>
         </div>
         <div className="domain-card" aria-label="AgentNativeAuth.com is available for acquisition">
           <div className="card-orbit orbit-a" /><div className="card-orbit orbit-b" />
-          <div className="domain-card-top"><span className="mini-icon"><LockKeyhole size={15} /></span><span>PREMIUM DIGITAL ASSET</span><span className="card-dots">•••</span></div>
+          <div className="domain-card-top"><span className="mini-icon"><LockKeyhole size={15} /></span><span>DOMAIN NAME OFFERING</span><span className="card-dots">•••</span></div>
           <div className="domain-visual"><div className="domain-glow" /><div className="domain-emblem"><Fingerprint size={38} strokeWidth={1.4} /></div><span className="domain-label">THE DOMAIN</span><p className="domain-name">AgentNative<span>Auth</span><b>.com</b></p><div className="domain-rule" /><div className="domain-status"><span className="pulse" /> Available for acquisition</div></div>
           <div className="domain-card-bottom"><span>AI <i>·</i> IDENTITY <i>·</i> TRUST</span><span>EST. FOR TOMORROW <ArrowUpRight size={13} /></span></div>
         </div>
